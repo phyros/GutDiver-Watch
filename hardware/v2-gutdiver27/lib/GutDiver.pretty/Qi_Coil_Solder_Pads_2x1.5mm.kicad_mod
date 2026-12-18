@@ -1,0 +1,50 @@
+(footprint "Qi_Coil_Solder_Pads_2x1.5mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Two solder pads for the Qi RX coil leads (CND-tek YX-A11-R351125). Place close to U1 AC1/AC2. Adjust to coil lead positions.")
+  (tags "Qi coil pads")
+
+  (property "Reference" "REF**" (at 0 -1.27 0)
+    (layer "F.SilkS")
+    (uuid "d95936bf-b03b-456f-9042-f5b9ae0af5fe")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Qi_Coil_Solder_Pads_2x1.5mm" (at 0 1.27 0)
+    (layer "F.Fab")
+    (uuid "60ed7d80-e1d9-4028-a2e6-5330dd87fcc5")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "0de95eb7-ae3b-4b0f-8750-8375da4217ea")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2.25 -1.25)
+    (end 2.25 1.25)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "4df83837-0392-4d1e-a35a-427fa8baf7ee")
+  )
+
+  (pad "1" smd roundrect
+    (at -1.25 0)
+    (size 1.5 2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "baea246a-ed6c-483c-b385-f56bada5cbb6")
+  )
+
+  (pad "2" smd roundrect
+    (at 1.25 0)
+    (size 1.5 2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "84774d3d-0907-4632-87b4-45738cc55d95")
+  )
+
+)

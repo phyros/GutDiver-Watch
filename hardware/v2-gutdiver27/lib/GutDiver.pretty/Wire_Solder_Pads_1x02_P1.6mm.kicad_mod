@@ -1,0 +1,50 @@
+(footprint "Wire_Solder_Pads_1x02_P1.6mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Two SMD solder pads 1.0x1.4 mm, 1.6 mm pitch, for wire/tab leads (motor, RTC backup cell). No through-holes so nothing pierces the display side.")
+  (tags "solder pad wire tab")
+
+  (property "Reference" "REF**" (at 0 -1.27 0)
+    (layer "F.SilkS")
+    (uuid "f21fefb1-f5e9-47b5-a376-fe717606da60")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Wire_Solder_Pads_1x02_P1.6mm" (at 0 1.27 0)
+    (layer "F.Fab")
+    (uuid "33d3f4c6-d9a7-4f3b-9b9c-0efe7141288f")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "646204b0-7f47-49a3-af47-c4e821126250")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.55 -0.95)
+    (end 1.55 0.95)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "5404aebc-95e6-4a4d-a079-1451b1e5d186")
+  )
+
+  (pad "1" smd roundrect
+    (at -0.8 0)
+    (size 1 1.4)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "a35ca557-a13b-4562-afc5-9986f000af20")
+  )
+
+  (pad "2" smd roundrect
+    (at 0.8 0)
+    (size 1 1.4)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "71b07786-f432-4663-abb9-8b67f9d0c49e")
+  )
+
+)

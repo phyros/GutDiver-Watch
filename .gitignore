@@ -1,0 +1,34 @@
+# KiCad backups, caches and lock files
+*-backups/
+.history/
+.mcp-backups/
+*.lck
+~*.lck
+*.kicad_prl
+*.bak
+*-bak
+*.bck
+*.sch-bak
+fp-info-cache
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+
+# Generated reports and scratch output
+*_drc_violations.json
+*.rpt
+*.log
+*.ini
+*-drl_map.ps
+*.net
+*.xml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Secrets (JLCPCB API keys etc.)
+.env
+*.key

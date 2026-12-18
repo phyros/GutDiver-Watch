@@ -1,0 +1,1693 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Text Notes 550  1250 0    50   ~ 0
+Pullups
+$Comp
+L GutDiverBoard-rescue:MS5803-14BA-SparkFun-Sensors U2
+U 1 1 5E977E63
+P 1350 6000
+F 0 "U2" H 1350 6560 45  0000 C CNN
+F 1 "MS5803-14BA" H 1350 6476 45  0000 C CNN
+F 2 "Silicon-Standard:MS5803" H 1350 6400 20  0001 C CNN
+F 3 "" H 1350 6000 60  0001 C CNN
+F 4 "IC-12111" H 1350 6381 60  0000 C CNN "Field4"
+	1    1350 6000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R2
+U 1 1 5E9794EF
+P 950 1350
+F 0 "R2" V 900 1200 50  0000 C CNN
+F 1 "10K" V 950 1350 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 880 1350 50  0001 C CNN
+F 3 "~" H 950 1350 50  0001 C CNN
+F 4 "C25744" V 950 1350 50  0001 C CNN "LCSC"
+	1    950  1350
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R3
+U 1 1 5E97A7C1
+P 950 1450
+F 0 "R3" V 900 1300 50  0000 C CNN
+F 1 "10K" V 950 1450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 880 1450 50  0001 C CNN
+F 3 "~" H 950 1450 50  0001 C CNN
+F 4 "C25744" V 950 1450 50  0001 C CNN "LCSC"
+	1    950  1450
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R4
+U 1 1 5E97B6EE
+P 1900 5650
+F 0 "R4" H 2000 5600 50  0000 C CNN
+F 1 "10K" V 1900 5650 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1830 5650 50  0001 C CNN
+F 3 "~" H 1900 5650 50  0001 C CNN
+F 4 "C25744" V 1900 5650 50  0001 C CNN "LCSC"
+	1    1900 5650
+	1    0    0    -1  
+$EndComp
+Text GLabel 750  1350 0    50   Input ~ 0
+SDA
+Text GLabel 750  1450 0    50   Input ~ 0
+SCL
+$Comp
+L Device:R R5
+U 1 1 5E97CEDA
+P 1900 6350
+F 0 "R5" H 1800 6450 50  0000 C CNN
+F 1 "10K" V 1900 6350 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1830 6350 50  0001 C CNN
+F 3 "~" H 1900 6350 50  0001 C CNN
+F 4 "C25744" V 1900 6350 50  0001 C CNN "LCSC"
+	1    1900 6350
+	-1   0    0    1   
+$EndComp
+Text GLabel 800  5900 0    50   Input ~ 0
+SDA
+Text GLabel 800  6000 0    50   Input ~ 0
+SCL
+Text GLabel 1900 5800 2    50   Input ~ 0
+Ps
+Text GLabel 1900 6200 2    50   Input ~ 0
+Ad
+Text GLabel 1150 1500 2    50   Input ~ 0
+3.3V
+Wire Wire Line
+	1100 1350 1100 1450
+Connection ~ 1100 1450
+Wire Wire Line
+	1100 1450 1100 1500
+Wire Wire Line
+	1100 1500 1150 1500
+Wire Wire Line
+	800  1350 750  1350
+Wire Wire Line
+	800  1450 750  1450
+Text GLabel 800  6200 0    50   Input ~ 0
+GND
+Text GLabel 800  5800 0    50   Input ~ 0
+3.3V
+Text GLabel 800  6100 0    50   Input ~ 0
+SD0
+$Comp
+L Device:C C3
+U 1 1 5E99E4AA
+P 800 5650
+F 0 "C3" H 900 5750 50  0000 L CNN
+F 1 "0.1uF" H 900 5650 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 838 5500 50  0001 C CNN
+F 3 "~" H 800 5650 50  0001 C CNN
+F 4 "C1525" H 800 5650 50  0001 C CNN "LCSC"
+	1    800  5650
+	1    0    0    -1  
+$EndComp
+Text GLabel 800  5500 0    50   Input ~ 0
+GND
+Text GLabel 1800 2500 3    50   Input ~ 0
+GND
+Text GLabel 700  2100 0    50   Input ~ 0
+5V
+Text GLabel 2700 2100 2    50   Input ~ 0
+3.3V
+Text Notes 550  1700 0    50   ~ 0
+3.3V power regulator
+Text GLabel 1200 700  2    50   Input ~ 0
+GND
+Text GLabel 1200 900  2    50   Input ~ 0
+SCL
+Text GLabel 1200 1000 2    50   Input ~ 0
+SDA
+$Comp
+L Connector:Conn_01x01_Male J6
+U 1 1 5E974441
+P 1000 700
+F 0 "J6" H 650 700 50  0000 C CNN
+F 1 "GND" H 850 700 50  0000 C CNN
+F 2 "TestPoint:TestPoint_Pad_1.5x1.5mm" H 1000 700 50  0001 C CNN
+F 3 "~" H 1000 700 50  0001 C CNN
+	1    1000 700 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x01_Male J7
+U 1 1 5E974447
+P 1000 800
+F 0 "J7" H 650 800 50  0000 C CNN
+F 1 "5V" H 850 800 50  0000 C CNN
+F 2 "TestPoint:TestPoint_Pad_1.5x1.5mm" H 1000 800 50  0001 C CNN
+F 3 "~" H 1000 800 50  0001 C CNN
+	1    1000 800 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x01_Male J8
+U 1 1 5E97444D
+P 1000 900
+F 0 "J8" H 650 900 50  0000 C CNN
+F 1 "SCL" H 850 900 50  0000 C CNN
+F 2 "TestPoint:TestPoint_Pad_1.5x1.5mm" H 1000 900 50  0001 C CNN
+F 3 "~" H 1000 900 50  0001 C CNN
+	1    1000 900 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:Conn_01x01_Male J9
+U 1 1 5E974453
+P 1000 1000
+F 0 "J9" H 650 1000 50  0000 C CNN
+F 1 "SDA" H 850 1000 50  0000 C CNN
+F 2 "TestPoint:TestPoint_Pad_1.5x1.5mm" H 1000 1000 50  0001 C CNN
+F 3 "~" H 1000 1000 50  0001 C CNN
+	1    1000 1000
+	1    0    0    -1  
+$EndComp
+Text Notes 550  600  0    50   ~ 0
+LCD connector
+Text GLabel 3550 5800 2    50   Input ~ 0
+SCL
+Text GLabel 3550 5900 2    50   Input ~ 0
+SDA
+$Comp
+L Battery_Management:LTC4054ES5-4.2 U9
+U 1 1 5E983204
+P 2100 4450
+F 0 "U9" H 2400 4200 50  0000 L CNN
+F 1 "TP4054" H 2150 4100 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:TSOT-23-5" H 2100 3950 50  0001 C CNN
+F 3 "https://www.analog.com/media/en/technical-documentation/data-sheets/405442xf.pdf" H 2100 4350 50  0001 C CNN
+F 4 "C32574" H 2100 4450 50  0001 C CNN "LCSC"
+	1    2100 4450
+	1    0    0    -1  
+$EndComp
+Text Notes 2150 5400 0    50   ~ 0
+RTC PCF8563
+Text Notes 550  5400 0    50   ~ 0
+Pressure sensor
+Text Notes 3800 600  0    50   ~ 0
+RTC batt. charger
+Text GLabel 2000 4150 0    50   Input ~ 0
+VUSB
+Text GLabel 2100 4850 3    50   Input ~ 0
+GND
+$Comp
+L Connector:Conn_01x04_Male J10
+U 1 1 5E9C8AD4
+P 1900 800
+F 0 "J10" H 1850 850 50  0000 C CNN
+F 1 "USB" H 1800 650 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" H 1900 800 50  0001 C CNN
+F 3 "~" H 1900 800 50  0001 C CNN
+	1    1900 800 
+	1    0    0    -1  
+$EndComp
+Text GLabel 2650 1000 2    50   Input ~ 0
+GND
+Text GLabel 2650 700  2    50   Input ~ 0
+VUSB
+Text Notes 1650 600  0    50   ~ 0
+External connector
+Text GLabel 3550 900  0    50   Input ~ 0
+RTC.Bat+
+$Comp
+L Device:R R6
+U 1 1 5E9D8435
+P 1700 4700
+F 0 "R6" H 1800 4800 50  0000 C CNN
+F 1 "1.6K" V 1700 4700 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1630 4700 50  0001 C CNN
+F 3 "~" H 1700 4700 50  0001 C CNN
+F 4 "C4908" H 1700 4700 50  0001 C CNN "LCSC"
+	1    1700 4700
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	1700 4850 2100 4850
+Text GLabel 2400 4150 2    50   Input ~ 0
+GND
+Wire Wire Line
+	2100 4150 2000 4150
+Text Notes 3150 600  0    50   ~ 0
+RTC Battery
+Text GLabel 6850 900  0    50   Input ~ 0
+GND
+Text GLabel 6850 1650 0    50   Input ~ 0
+GND
+Text GLabel 8150 900  0    50   Input ~ 0
+GND
+Text GLabel 8150 1650 0    50   Input ~ 0
+GND
+Text GLabel 10550 3550 2    50   Input ~ 0
+RX
+Text GLabel 10550 3350 2    50   Input ~ 0
+TX
+Text GLabel 7250 1300 2    50   Input ~ 0
+B1
+Text GLabel 8850 1300 3    50   Input ~ 0
+B3
+Text GLabel 8550 2050 2    50   Input ~ 0
+B4
+Text Notes 6600 600  0    50   ~ 0
+Reed "Buttons"
+$Comp
+L Device:R R11
+U 1 1 5E9B21FF
+P 3800 6200
+F 0 "R11" V 3900 6150 50  0000 C CNN
+F 1 "10K" V 3800 6200 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 3730 6200 50  0001 C CNN
+F 3 "~" H 3800 6200 50  0001 C CNN
+F 4 "C25744" V 3800 6200 50  0001 C CNN "LCSC"
+	1    3800 6200
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R12
+U 1 1 5E9A3797
+P 9750 950
+F 0 "R12" V 9850 1050 50  0000 C CNN
+F 1 "330" V 9750 950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 9680 950 50  0001 C CNN
+F 3 "~" H 9750 950 50  0001 C CNN
+F 4 "C25104" H 9750 950 50  0001 C CNN "LCSC"
+	1    9750 950 
+	0    -1   -1   0   
+$EndComp
+Text GLabel 9850 1250 2    50   Input ~ 0
+GND
+Text GLabel 9600 950  0    50   Input ~ 0
+Vib
+Wire Notes Line
+	500  500  500  7700
+Wire Notes Line
+	2100 5300 2100 7700
+Text Notes 9450 600  0    50   ~ 0
+Vibration
+$Comp
+L Connector:Conn_01x02_Male J3
+U 1 1 5E9C5C4C
+P 9650 1150
+F 0 "J3" H 9600 1100 50  0000 C CNN
+F 1 "Motor Vibration" H 9758 1240 50  0000 C CNN
+F 2 "Capacitor_Tantalum_SMD:CP_EIA-3216-10_Kemet-I" H 9650 1150 50  0001 C CNN
+F 3 "~" H 9650 1150 50  0001 C CNN
+	1    9650 1150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10200 1150 9850 1150
+$Comp
+L Sensor_Magnetic:A1301EUA-T U5
+U 1 1 5E9DA07A
+P 7250 1000
+F 0 "U5" V 6883 1000 50  0000 C CNN
+F 1 "H1" V 6974 1000 50  0000 C CNN
+F 2 "Librería_GutSigns:TO-92S-thin" H 7250 650 50  0001 L CIN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A1301-2-Datasheet.ashx" H 7150 1000 50  0001 C CNN
+F 4 "C73293" V 7250 1000 50  0001 C CNN "LCSC"
+F 5 "SK1816G" V 7250 1000 50  0001 C CNN "Modelo"
+	1    7250 1000
+	0    1    1    0   
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG0101
+U 1 1 5F29F888
+P 850 7450
+F 0 "#FLG0101" H 850 7525 50  0001 C CNN
+F 1 "PWR_FLAG" H 850 7623 50  0000 C CNN
+F 2 "" H 850 7450 50  0001 C CNN
+F 3 "~" H 850 7450 50  0001 C CNN
+	1    850  7450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG0102
+U 1 1 5F2A0EC6
+P 1250 7450
+F 0 "#FLG0102" H 1250 7525 50  0001 C CNN
+F 1 "PWR_FLAG" H 1250 7623 50  0000 C CNN
+F 2 "" H 1250 7450 50  0001 C CNN
+F 3 "~" H 1250 7450 50  0001 C CNN
+	1    1250 7450
+	1    0    0    -1  
+$EndComp
+Text GLabel 1250 7450 3    50   Input ~ 0
+GND
+Text GLabel 850  7450 3    50   Input ~ 0
+5V
+NoConn ~ 800  6100
+Text GLabel 2800 4450 2    50   Input ~ 0
+Bat+
+Text GLabel 2950 3450 2    50   Input ~ 0
+Bat+
+$Comp
+L GutDiverBoard-rescue:MOSFET_PCH-SI2309DS-SparkFun-DiscreteSemi Q2
+U 1 1 5F33C7D4
+P 5050 1150
+F 0 "Q2" V 5000 1300 45  0000 C CNN
+F 1 "MOSFET_SI2301CDS-T1-GE3" V 5250 1150 45  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 5050 1350 20  0001 C CNN
+F 3 "" H 5050 1150 50  0001 C CNN
+F 4 "TRANS-08285" V 5350 1150 60  0001 C CNN "Field4"
+F 5 "C10487" V 5050 1150 50  0001 C CNN "LCSC"
+	1    5050 1150
+	0    1    1    0   
+$EndComp
+Text GLabel 4950 750  0    50   Input ~ 0
+VUSB
+Text GLabel 4700 1250 0    50   Input ~ 0
+5V
+Wire Wire Line
+	4800 850  4950 850 
+Wire Wire Line
+	4950 850  4950 950 
+Wire Wire Line
+	4950 750  4950 850 
+Connection ~ 4950 850 
+Text Notes 4550 600  0    50   ~ 0
+Base V detection
+Wire Wire Line
+	2500 4450 2600 4450
+$Comp
+L Device:R R16
+U 1 1 5F3A9BF5
+P 2600 4600
+F 0 "R16" V 2500 4600 50  0000 C CNN
+F 1 "100K" V 2600 4600 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 2530 4600 50  0001 C CNN
+F 3 "~" H 2600 4600 50  0001 C CNN
+F 4 "C25741" V 2600 4600 50  0001 C CNN "LCSC"
+	1    2600 4600
+	-1   0    0    1   
+$EndComp
+Connection ~ 2600 4450
+Wire Wire Line
+	2600 4450 2800 4450
+$Comp
+L Device:R R17
+U 1 1 5F3AAB04
+P 2600 4900
+F 0 "R17" V 2500 4900 50  0000 C CNN
+F 1 "100K" V 2600 4900 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 2530 4900 50  0001 C CNN
+F 3 "~" H 2600 4900 50  0001 C CNN
+F 4 "C25741" V 2600 4900 50  0001 C CNN "LCSC"
+	1    2600 4900
+	-1   0    0    1   
+$EndComp
+Text GLabel 2600 5050 3    50   Input ~ 0
+GND
+Text GLabel 1650 4250 0    50   Input ~ 0
+Charging
+Text GLabel 10550 5250 2    50   Input ~ 0
+Charging
+Wire Wire Line
+	2650 4750 2600 4750
+Connection ~ 2600 4750
+Text Notes 550  4100 0    50   ~ 0
+Main battery charger
+Text Notes 10600 7650 0    50   ~ 0
+2.0
+$Comp
+L Device:Battery_Cell BT2
+U 1 1 5F338F5F
+P 2400 3650
+F 0 "BT2" H 2400 3600 50  0000 L CNN
+F 1 "Main.Bat" H 2250 3450 50  0000 L CNN
+F 2 "Librería_GutSigns:LiPoBatt_100mA" V 2400 3710 50  0001 C CNN
+F 3 "~" V 2400 3710 50  0001 C CNN
+	1    2400 3650
+	1    0    0    -1  
+$EndComp
+Text GLabel 4000 1050 2    50   Input ~ 0
+RTC.Bat+
+Text GLabel 4000 750  2    50   Input ~ 0
+3.3V
+$Comp
+L Interface_USB:CP2102N-A01-GQFN28 U11
+U 1 1 5F44940D
+P 4850 4850
+F 0 "U11" H 4850 3461 50  0000 C CNN
+F 1 "CP2102N-A01-GQFN28" H 4850 3370 50  0000 C CNN
+F 2 "Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm" H 5300 3650 50  0001 L CNN
+F 3 "https://www.silabs.com/documents/public/data-sheets/cp2102n-datasheet.pdf" H 4900 4100 50  0001 C CNN
+F 4 "C6568" H 4850 4850 50  0001 C CNN "LCSC"
+	1    4850 4850
+	1    0    0    -1  
+$EndComp
+Text GLabel 4350 4250 0    50   Input ~ 0
+D+
+Text GLabel 4350 4350 0    50   Input ~ 0
+D-
+Text GLabel 4350 4150 0    50   Input ~ 0
+VUSB
+Text GLabel 4750 3550 1    50   Input ~ 0
+VUSB
+$Comp
+L Device:C C12
+U 1 1 5F478406
+P 4250 3400
+F 0 "C12" H 4350 3350 50  0000 L CNN
+F 1 "1uF" H 4350 3450 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 4288 3250 50  0001 C CNN
+F 3 "~" H 4250 3400 50  0001 C CNN
+F 4 "C52923" H 4250 3400 50  0001 C CNN "LCSC"
+	1    4250 3400
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	4250 3250 4500 3250
+Text GLabel 4250 3250 0    50   Input ~ 0
+GND
+Wire Wire Line
+	4850 3550 4900 3550
+Text GLabel 4900 3250 2    50   Input ~ 0
+GND
+$Comp
+L Device:R R15
+U 1 1 5F486319
+P 4200 3950
+F 0 "R15" V 4100 3950 50  0000 C CNN
+F 1 "4.7K" V 4200 3950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 4130 3950 50  0001 C CNN
+F 3 "~" H 4200 3950 50  0001 C CNN
+F 4 "C25900" V 4200 3950 50  0001 C CNN "LCSC"
+	1    4200 3950
+	0    -1   -1   0   
+$EndComp
+Text GLabel 4050 3950 1    50   Input ~ 0
+FTDI.VDD
+Text GLabel 5350 4050 2    50   Input ~ 0
+RX
+Text GLabel 5350 3950 2    50   Input ~ 0
+TX
+Text Notes 3950 3100 0    50   ~ 0
+USB FTDI UART
+Wire Notes Line
+	6000 3000 6000 6650
+Wire Notes Line
+	500  6650 6000 6650
+Text GLabel 7650 900  2    50   Input ~ 0
+3.3V
+Text GLabel 8950 1650 2    50   Input ~ 0
+3.3V
+Text GLabel 7650 1650 2    50   Input ~ 0
+3.3V
+$Comp
+L Transistor_BJT:2N3055 Q1
+U 1 1 5F37060F
+P 10100 950
+F 0 "Q1" H 10290 996 50  0000 L CNN
+F 1 "S8050" H 10290 905 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 10300 875 50  0001 L CIN
+F 3 "http://www.onsemi.com/pub_link/Collateral/2N3055-D.PDF" H 10100 950 50  0001 L CNN
+F 4 "C2146" H 10100 950 50  0001 C CNN "LCSC"
+	1    10100 950 
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4700 1250 4800 1250
+Wire Wire Line
+	4800 1150 4800 1250
+Connection ~ 4800 1250
+Wire Wire Line
+	4800 1250 4850 1250
+$Comp
+L Diode:1N4148WS D2
+U 1 1 5F38EBD6
+P 4000 900
+F 0 "D2" V 4100 1050 50  0000 R CNN
+F 1 "1N4148WS" V 3900 1350 50  0001 R CNN
+F 2 "Diode_SMD:D_SOD-323" H 4000 725 50  0001 C CNN
+F 3 "https://www.vishay.com/docs/85751/1n4148ws.pdf" H 4000 900 50  0001 C CNN
+F 4 "C2128" V 4000 900 50  0001 C CNN "LCSC"
+	1    4000 900 
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C15
+U 1 1 5F3A32D3
+P 4500 3400
+F 0 "C15" H 4500 3500 50  0000 L CNN
+F 1 "0.1uF" H 4500 3300 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 4538 3250 50  0001 C CNN
+F 3 "~" H 4500 3400 50  0001 C CNN
+F 4 "C1525" H 4500 3400 50  0001 C CNN "LCSC"
+	1    4500 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4250 3550 4500 3550
+Connection ~ 4500 3550
+Wire Wire Line
+	4500 3550 4750 3550
+$Comp
+L Device:C C13
+U 1 1 5F3A4A7C
+P 4900 3400
+F 0 "C13" H 5015 3446 50  0000 L CNN
+F 1 "0.1uF" H 5000 3350 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 4938 3250 50  0001 C CNN
+F 3 "~" H 4900 3400 50  0001 C CNN
+F 4 "C1525" H 4900 3400 50  0001 C CNN "LCSC"
+	1    4900 3400
+	1    0    0    -1  
+$EndComp
+Text GLabel 3950 6200 2    50   Input ~ 0
+3.3V
+NoConn ~ 5350 3750
+NoConn ~ 5350 4150
+NoConn ~ 5350 4350
+NoConn ~ 5350 4450
+NoConn ~ 5350 4650
+NoConn ~ 5350 4750
+NoConn ~ 5350 4950
+NoConn ~ 5350 5050
+NoConn ~ 5350 5150
+NoConn ~ 5350 5350
+NoConn ~ 5350 5450
+NoConn ~ 5350 5550
+NoConn ~ 5350 5650
+NoConn ~ 5350 5750
+NoConn ~ 5350 5850
+NoConn ~ 5350 5950
+Text GLabel 4850 6150 2    50   Input ~ 0
+GND
+$Comp
+L Device:LED D4
+U 1 1 5F412368
+P 6150 950
+F 0 "D4" H 6250 1000 50  0000 C CNN
+F 1 "LED v" H 6000 1000 50  0000 C CNN
+F 2 "LED_SMD:LED_0805_2012Metric" H 6150 950 50  0001 C CNN
+F 3 "~" H 6150 950 50  0001 C CNN
+F 4 "C2297" H 6150 950 50  0001 C CNN "LCSC"
+	1    6150 950 
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:LED D3
+U 1 1 5F41303A
+P 6150 750
+F 0 "D3" H 6250 800 50  0000 C CNN
+F 1 "LED R" H 6000 800 50  0000 C CNN
+F 2 "LED_SMD:LED_0805_2012Metric" H 6150 750 50  0001 C CNN
+F 3 "~" H 6150 750 50  0001 C CNN
+F 4 "C84256" H 6150 750 50  0001 C CNN "LCSC"
+	1    6150 750 
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R R19
+U 1 1 5F4157E8
+P 5850 950
+F 0 "R19" V 5950 950 50  0000 C CNN
+F 1 "330" V 5850 950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 5780 950 50  0001 C CNN
+F 3 "~" H 5850 950 50  0001 C CNN
+F 4 "C25104" V 5850 950 50  0001 C CNN "LCSC"
+	1    5850 950 
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D5
+U 1 1 5F41A64E
+P 6150 1150
+F 0 "D5" H 6250 1200 50  0000 C CNN
+F 1 "LED v" H 6000 1200 50  0000 C CNN
+F 2 "LED_SMD:LED_0805_2012Metric" H 6150 1150 50  0001 C CNN
+F 3 "~" H 6150 1150 50  0001 C CNN
+F 4 "C2297" H 6150 1150 50  0001 C CNN "LCSC"
+	1    6150 1150
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R R20
+U 1 1 5F41B18C
+P 5850 1150
+F 0 "R20" V 5950 1150 50  0000 C CNN
+F 1 "330" V 5850 1150 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 5780 1150 50  0001 C CNN
+F 3 "~" H 5850 1150 50  0001 C CNN
+F 4 "C25104" V 5850 1150 50  0001 C CNN "LCSC"
+	1    5850 1150
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	5700 1150 5700 950 
+Text GLabel 5700 750  0    50   Input ~ 0
+VUSB
+Text GLabel 5700 950  0    50   Input ~ 0
+FTDI.VDD
+Text GLabel 6300 1150 2    50   Input ~ 0
+TX
+Text GLabel 6300 950  2    50   Input ~ 0
+RX
+Text GLabel 6300 750  2    50   Input ~ 0
+GND
+Wire Notes Line
+	6550 500  6550 3000
+Text Notes 5350 600  0    50   ~ 0
+USB - UART LEDs
+$Comp
+L GutDiverBoard-rescue:BATTERY-12MM_SMD-SparkFun-Batteries B2
+U 1 1 5F42B73A
+P 3550 1100
+F 0 "B2" V 3850 800 45  0000 L CNN
+F 1 "B.RTC" V 3200 800 45  0000 L CNN
+F 2 "Batteries:BATTCON-6.8MM" H 3550 1350 20  0001 C CNN
+F 3 "" H 3550 1100 50  0001 C CNN
+F 4 "BATT-08044" V 3850 950 60  0001 L CNN "Field4"
+F 5 "MS920SE-FL27E101" V 3550 1100 50  0001 C CNN "Field5"
+	1    3550 1100
+	0    1    1    0   
+$EndComp
+$Comp
+L Timer_RTC:PCF8563T U4
+U 1 1 5F6075DF
+P 3150 6000
+F 0 "U4" H 3400 6350 50  0000 C CNN
+F 1 "PCF8563T" H 2850 6350 50  0000 C CNN
+F 2 "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" H 3150 6000 50  0001 C CNN
+F 3 "https://assets.nexperia.com/documents/data-sheet/PCF8563.pdf" H 3150 6000 50  0001 C CNN
+F 4 "C7440" H 3150 6000 50  0001 C CNN "LCSC"
+	1    3150 6000
+	1    0    0    -1  
+$EndComp
+$Comp
+L GutDiverBoard-rescue:CRYSTAL-32.768KHZSMD-3.2X1.5-SparkFun-Clocks Y2
+U 1 1 5F6089F5
+P 2700 6000
+F 0 "Y2" V 2600 6000 45  0000 L CNN
+F 1 "CRY 32.7" V 2700 5600 45  0001 L CNN
+F 2 "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm" H 2700 6200 20  0001 C CNN
+F 3 "" H 2700 6000 50  0001 C CNN
+F 4 "XTAL-13062" V 3050 5800 60  0001 L CNN "Field4"
+F 5 "C32346" V 2700 6000 50  0001 C CNN "LCSC"
+	1    2700 6000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2700 5800 2750 5800
+Wire Wire Line
+	2750 6200 2700 6200
+Wire Wire Line
+	2700 6200 2700 6100
+Text GLabel 3150 5550 0    50   Input ~ 0
+RTC.Bat+
+Wire Wire Line
+	3150 5600 3150 5550
+$Comp
+L RF_Module:ESP32-PICO-D4 U12
+U 1 1 60804672
+P 9750 4450
+F 0 "U12" H 9750 2761 50  0000 C CNN
+F 1 "ESP32-PICO-D4" H 9750 2670 50  0000 C CNN
+F 2 "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.3x5.3mm" H 9750 2750 50  0001 C CNN
+F 3 "https://www.espressif.com/sites/default/files/documentation/esp32-pico-d4_datasheet_en.pdf" H 10000 3450 50  0001 C CNN
+F 4 " C193707" H 9750 4450 50  0001 C CNN "LCSC"
+	1    9750 4450
+	1    0    0    -1  
+$EndComp
+Text GLabel 4900 3550 2    50   Input ~ 0
+FTDI.VDD
+$Comp
+L Sensor_Magnetic:A1301EUA-T U7
+U 1 1 6083385D
+P 8550 1000
+F 0 "U7" V 8183 1000 50  0000 C CNN
+F 1 "H3" V 8274 1000 50  0000 C CNN
+F 2 "Librería_GutSigns:TO-92S-thin" H 8550 650 50  0001 L CIN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A1301-2-Datasheet.ashx" H 8450 1000 50  0001 C CNN
+F 4 "C73293" V 8550 1000 50  0001 C CNN "LCSC"
+	1    8550 1000
+	0    1    1    0   
+$EndComp
+$Comp
+L Sensor_Magnetic:A1301EUA-T U6
+U 1 1 6083431E
+P 7250 1750
+F 0 "U6" V 6883 1750 50  0000 C CNN
+F 1 "H2" V 6974 1750 50  0000 C CNN
+F 2 "Librería_GutSigns:TO-92S-thin" H 7250 1400 50  0001 L CIN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A1301-2-Datasheet.ashx" H 7150 1750 50  0001 C CNN
+F 4 "C73293" V 7250 1750 50  0001 C CNN "LCSC"
+	1    7250 1750
+	0    1    1    0   
+$EndComp
+$Comp
+L Sensor_Magnetic:A1301EUA-T U8
+U 1 1 6083507B
+P 8550 1750
+F 0 "U8" V 8183 1750 50  0000 C CNN
+F 1 "H4" V 8274 1750 50  0000 C CNN
+F 2 "Librería_GutSigns:TO-92S-thin" H 8550 1400 50  0001 L CIN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A1301-2-Datasheet.ashx" H 8450 1750 50  0001 C CNN
+F 4 "C73293" V 8550 1750 50  0001 C CNN "LCSC"
+	1    8550 1750
+	0    1    1    0   
+$EndComp
+Wire Notes Line
+	500  5300 4350 5300
+$Comp
+L Gut_Lib:XB5353A U1
+U 1 1 6087E4BE
+P 1550 3600
+F 0 "U1" H 1550 4015 50  0000 C CNN
+F 1 "XB5353A" H 1550 3924 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23-5" H 1600 3300 50  0001 C CNN
+F 3 "https://datasheet.lcsc.com/szlcsc/1811200040_XySemi-XB5353A_C80628.pdf" H 1550 3600 50  0001 C CNN
+F 4 "C80628" H 1550 3200 50  0001 C CNN "LCSC"
+	1    1550 3600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R14
+U 1 1 60883C66
+P 2000 3450
+F 0 "R14" V 1900 3400 50  0000 C CNN
+F 1 "100" V 2000 3450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1930 3450 50  0001 C CNN
+F 3 "~" H 2000 3450 50  0001 C CNN
+F 4 "C25076" V 2000 3450 50  0001 C CNN "LCSC"
+	1    2000 3450
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C2
+U 1 1 60884433
+P 2150 3600
+F 0 "C2" H 2150 3700 50  0000 L CNN
+F 1 "0.1uF" H 2150 3500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 2188 3450 50  0001 C CNN
+F 3 "~" H 2150 3600 50  0001 C CNN
+F 4 "C1525" H 2150 3600 50  0001 C CNN "LCSC"
+	1    2150 3600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1850 3600 2000 3600
+Wire Wire Line
+	2000 3600 2000 3750
+Wire Wire Line
+	2000 3750 2150 3750
+Text GLabel 3150 6400 2    50   Input ~ 0
+GND
+Wire Wire Line
+	2150 3450 2400 3450
+Connection ~ 2150 3450
+Wire Wire Line
+	2150 3750 2400 3750
+Connection ~ 2150 3750
+Connection ~ 2400 3450
+Wire Wire Line
+	1250 3450 1250 3750
+Text GLabel 1250 3600 0    50   Input ~ 0
+GND
+$Comp
+L GutDiverBoard-rescue:MOSFET_PCH-SI2309DS-SparkFun-DiscreteSemi Q3
+U 1 1 60894DA5
+P 2750 3550
+F 0 "Q3" V 2700 3700 45  0000 C CNN
+F 1 "B.P.FET" V 2500 3550 45  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 2750 3750 20  0001 C CNN
+F 3 "" H 2750 3550 50  0001 C CNN
+F 4 "TRANS-08285" V 3050 3550 60  0001 C CNN "Field4"
+F 5 "C10487" V 2750 3550 50  0001 C CNN "LCSC"
+	1    2750 3550
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2400 3450 2550 3450
+Wire Wire Line
+	2850 3750 2400 3750
+Connection ~ 2400 3750
+$Comp
+L Device:Jumper_NO_Small JP1
+U 1 1 608AB797
+P 2750 3350
+F 0 "JP1" H 2750 3535 50  0000 C CNN
+F 1 "En caso de que no cargue" H 2750 3444 50  0000 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" H 2750 3350 50  0001 C CNN
+F 3 "~" H 2750 3350 50  0001 C CNN
+	1    2750 3350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2850 3350 2850 3450
+Wire Wire Line
+	2850 3450 2950 3450
+Wire Wire Line
+	2650 3350 2650 3450
+Wire Wire Line
+	2650 3450 2550 3450
+Connection ~ 2550 3450
+Text Notes 550  3100 0    50   ~ 0
+Main battery protection
+Text GLabel 5250 1250 2    50   Input ~ 0
+Bat+
+$Comp
+L Device:R R18
+U 1 1 5F41B62B
+P 5100 2450
+F 0 "R18" V 5200 2450 50  0000 C CNN
+F 1 "1K" V 5100 2450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 5030 2450 50  0001 C CNN
+F 3 "~" H 5100 2450 50  0001 C CNN
+F 4 "C11702" V 5100 2450 50  0001 C CNN "LCSC"
+	1    5100 2450
+	0    1    1    0   
+$EndComp
+Text GLabel 5250 2450 2    50   Input ~ 0
+VUSB
+Text Notes 6350 2500 2    50   ~ 0
+Wake up for charging
+$Comp
+L Diode:1N4148WS D12
+U 1 1 608D0A87
+P 4800 2450
+F 0 "D12" H 4850 2350 50  0000 R CNN
+F 1 "1N4148WS" V 4700 2850 50  0001 R CNN
+F 2 "Diode_SMD:D_SOD-323" H 4800 2275 50  0001 C CNN
+F 3 "https://www.vishay.com/docs/85751/1n4148ws.pdf" H 4800 2450 50  0001 C CNN
+F 4 "C2128" V 4800 2450 50  0001 C CNN "LCSC"
+	1    4800 2450
+	1    0    0    -1  
+$EndComp
+Text GLabel 1300 2200 0    50   Input ~ 0
+En.LDO
+Wire Wire Line
+	2600 2500 2600 2400
+$Comp
+L Device:R R1
+U 1 1 6090A148
+P 1300 2350
+F 0 "R1" H 1200 2450 50  0000 C CNN
+F 1 "10K" V 1300 2350 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1230 2350 50  0001 C CNN
+F 3 "~" H 1300 2350 50  0001 C CNN
+F 4 "C25744" V 1300 2350 50  0001 C CNN "LCSC"
+	1    1300 2350
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	800  2400 800  2500
+Wire Wire Line
+	800  2500 1300 2500
+Connection ~ 1300 2500
+$Comp
+L Device:R R21
+U 1 1 60936074
+P 4050 2250
+F 0 "R21" V 4150 2300 50  0000 C CNN
+F 1 "1K" V 4050 2250 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 3980 2250 50  0001 C CNN
+F 3 "~" H 4050 2250 50  0001 C CNN
+F 4 "C11702" V 4050 2250 50  0001 C CNN "LCSC"
+	1    4050 2250
+	0    -1   -1   0   
+$EndComp
+Text GLabel 4550 2050 2    50   Input ~ 0
+En.LDO
+$Comp
+L Diode:1N4148WS D9
+U 1 1 60936084
+P 4350 2250
+F 0 "D9" H 4400 2350 50  0000 R CNN
+F 1 "1N4148WS" V 4250 2650 50  0001 R CNN
+F 2 "Diode_SMD:D_SOD-323" H 4350 2075 50  0001 C CNN
+F 3 "https://www.vishay.com/docs/85751/1n4148ws.pdf" H 4350 2250 50  0001 C CNN
+F 4 "C2128" V 4350 2250 50  0001 C CNN "LCSC"
+	1    4350 2250
+	-1   0    0    1   
+$EndComp
+Text GLabel 10550 5050 2    50   Input ~ 0
+LATCH
+Text GLabel 5250 2250 2    50   Input ~ 0
+LATCH
+$Comp
+L Device:R R24
+U 1 1 60942FB7
+P 5100 2250
+F 0 "R24" V 5200 2250 50  0000 C CNN
+F 1 "1K" V 5100 2250 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 5030 2250 50  0001 C CNN
+F 3 "~" H 5100 2250 50  0001 C CNN
+F 4 "C11702" V 5100 2250 50  0001 C CNN "LCSC"
+	1    5100 2250
+	0    1    1    0   
+$EndComp
+$Comp
+L Diode:1N4148WS D11
+U 1 1 609438DE
+P 4800 2250
+F 0 "D11" H 4850 2350 50  0000 R CNN
+F 1 "1N4148WS" V 4700 2650 50  0001 R CNN
+F 2 "Diode_SMD:D_SOD-323" H 4800 2075 50  0001 C CNN
+F 3 "https://www.vishay.com/docs/85751/1n4148ws.pdf" H 4800 2250 50  0001 C CNN
+F 4 "C2128" V 4800 2250 50  0001 C CNN "LCSC"
+	1    4800 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4650 2450 4650 2250
+Wire Wire Line
+	4500 2250 4550 2250
+Connection ~ 4650 2250
+Wire Wire Line
+	4550 2250 4550 2050
+Connection ~ 4550 2250
+Wire Wire Line
+	4550 2250 4650 2250
+Text Notes 6350 2300 2    50   ~ 0
+Keep up (from GPIO)
+Text Notes 3150 2400 0    50   ~ 0
+Wake up from button
+$Comp
+L Device:LED D1
+U 1 1 60974246
+P 1400 4600
+F 0 "D1" V 1350 4500 50  0000 C CNN
+F 1 "LED Carga" H 1350 4700 50  0000 C CNN
+F 2 "LED_SMD:LED_0805_2012Metric" H 1400 4600 50  0001 C CNN
+F 3 "~" H 1400 4600 50  0001 C CNN
+F 4 "C84256" H 1400 4600 50  0001 C CNN "LCSC"
+	1    1400 4600
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R13
+U 1 1 60974251
+P 1550 4450
+F 0 "R13" V 1450 4400 50  0000 C CNN
+F 1 "330" V 1550 4450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 1480 4450 50  0001 C CNN
+F 3 "~" H 1550 4450 50  0001 C CNN
+F 4 "C25104" V 1550 4450 50  0001 C CNN "LCSC"
+	1    1550 4450
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1400 4750 1400 4850
+Wire Wire Line
+	1400 4850 1700 4850
+Connection ~ 1700 4850
+Wire Wire Line
+	1650 4250 1700 4250
+Wire Wire Line
+	1700 4250 1700 4450
+Connection ~ 1700 4450
+$Comp
+L Device:C C6
+U 1 1 6099EA2D
+P 2550 5900
+F 0 "C6" V 2500 5750 50  0000 L CNN
+F 1 "12pF" V 2400 5800 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 2588 5750 50  0001 C CNN
+F 3 "~" H 2550 5900 50  0001 C CNN
+F 4 "C1547" H 2550 5900 50  0001 C CNN "LCSC"
+	1    2550 5900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C7
+U 1 1 609A1F62
+P 2550 6100
+F 0 "C7" V 2500 5950 50  0000 L CNN
+F 1 "12pF" V 2700 6050 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 2588 5950 50  0001 C CNN
+F 3 "~" H 2550 6100 50  0001 C CNN
+F 4 "C1547" H 2550 6100 50  0001 C CNN "LCSC"
+	1    2550 6100
+	0    1    1    0   
+$EndComp
+Connection ~ 2700 6100
+Wire Wire Line
+	2700 5800 2700 5900
+Connection ~ 2700 5900
+Wire Wire Line
+	2400 5900 2400 6000
+Wire Wire Line
+	3150 6400 2300 6400
+Wire Wire Line
+	2300 6400 2300 6000
+Wire Wire Line
+	2300 6000 2400 6000
+Connection ~ 2400 6000
+Wire Wire Line
+	2400 6000 2400 6100
+Text GLabel 3600 6200 3    50   Input ~ 0
+IO34
+Wire Wire Line
+	3650 6200 3550 6200
+Text GLabel 10550 5450 2    50   Input ~ 0
+IO34
+$Comp
+L Device:C C8
+U 1 1 609B31D3
+P 3300 5550
+F 0 "C8" V 3250 5400 50  0000 L CNN
+F 1 "1uF" V 3250 5600 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 3338 5400 50  0001 C CNN
+F 3 "~" H 3300 5550 50  0001 C CNN
+F 4 "C52923" H 3300 5550 50  0001 C CNN "LCSC"
+	1    3300 5550
+	0    1    1    0   
+$EndComp
+Connection ~ 2100 4150
+$Comp
+L Device:C C4
+U 1 1 609BB26A
+P 2250 4150
+F 0 "C4" V 2200 4000 50  0000 L CNN
+F 1 "10uF" V 2150 4250 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2288 4000 50  0001 C CNN
+F 3 "~" H 2250 4150 50  0001 C CNN
+F 4 "C15850" H 2250 4150 50  0001 C CNN "LCSC"
+	1    2250 4150
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R25
+U 1 1 609BC739
+P 5850 750
+F 0 "R25" V 5750 750 50  0000 C CNN
+F 1 "1K" V 5850 750 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 5780 750 50  0001 C CNN
+F 3 "~" H 5850 750 50  0001 C CNN
+F 4 "C11702" V 5850 750 50  0001 C CNN "LCSC"
+	1    5850 750 
+	0    1    1    0   
+$EndComp
+Text GLabel 6150 3350 2    50   Input ~ 0
+RTS
+Text GLabel 6600 3350 1    50   Input ~ 0
+DTR
+Wire Wire Line
+	6450 3850 6450 3900
+Text GLabel 10550 3250 2    50   Input ~ 0
+GPIO0
+Text GLabel 5350 4250 2    50   Input ~ 0
+DTR
+Text GLabel 5350 3850 2    50   Input ~ 0
+RTS
+Text GLabel 8500 3050 0    50   Input ~ 0
+EN
+$Comp
+L Device:D_TVS D6
+U 1 1 60872389
+P 2250 1250
+F 0 "D6" V 2100 1100 50  0000 L CNN
+F 1 "D_TVS" V 2250 900 50  0000 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 2250 1250 50  0001 C CNN
+F 3 "~" H 2250 1250 50  0001 C CNN
+F 4 "C383211" V 2250 1250 50  0001 C CNN "LCSC"
+	1    2250 1250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2250 1400 2400 1400
+Connection ~ 2400 1400
+Wire Wire Line
+	2400 1400 2550 1400
+Wire Wire Line
+	2650 1000 2650 1450
+Wire Wire Line
+	2650 1450 2400 1450
+Wire Wire Line
+	2400 1450 2400 1400
+Wire Wire Line
+	2100 700  2250 700 
+Wire Wire Line
+	2100 800  2400 800 
+Wire Wire Line
+	2100 900  2550 900 
+Wire Wire Line
+	2100 1000 2650 1000
+Wire Wire Line
+	2550 1100 2550 900 
+Connection ~ 2550 900 
+Wire Wire Line
+	2550 900  2650 900 
+Wire Wire Line
+	2400 1100 2400 800 
+Connection ~ 2400 800 
+Wire Wire Line
+	2400 800  2650 800 
+Wire Wire Line
+	2250 1100 2250 700 
+Connection ~ 2250 700 
+Wire Wire Line
+	2250 700  2650 700 
+Wire Notes Line
+	1600 1150 500  1150
+Wire Notes Line
+	1600 1500 6550 1500
+Wire Notes Line
+	3100 1500 3100 500 
+Wire Notes Line
+	3750 500  3750 1500
+$Comp
+L Device:D_TVS D7
+U 1 1 609138BD
+P 2400 1250
+F 0 "D7" V 2250 1100 50  0000 L CNN
+F 1 "D_TVS" V 2400 900 50  0001 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 2400 1250 50  0001 C CNN
+F 3 "~" H 2400 1250 50  0001 C CNN
+F 4 "C383211" V 2400 1250 50  0001 C CNN "LCSC"
+	1    2400 1250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:D_TVS D8
+U 1 1 60913D56
+P 2550 1250
+F 0 "D8" V 2400 1100 50  0000 L CNN
+F 1 "D_TVS" V 2550 900 50  0001 L CNN
+F 2 "Diode_SMD:D_SOD-523" H 2550 1250 50  0001 C CNN
+F 3 "~" H 2550 1250 50  0001 C CNN
+F 4 "C383211" V 2550 1250 50  0001 C CNN "LCSC"
+	1    2550 1250
+	0    1    1    0   
+$EndComp
+Text GLabel 10200 750  1    50   Input ~ 0
+3.3V
+$Comp
+L Transistor_BJT:2N3055 Q5
+U 1 1 6091F957
+P 6800 3650
+F 0 "Q5" H 6600 3550 50  0000 L CNN
+F 1 "S8050" H 6600 3450 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 7000 3575 50  0001 L CIN
+F 3 "http://www.onsemi.com/pub_link/Collateral/2N3055-D.PDF" H 6800 3650 50  0001 L CNN
+F 4 "C2146" H 6800 3650 50  0001 C CNN "LCSC"
+	1    6800 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R27
+U 1 1 60924F7A
+P 6600 3500
+F 0 "R27" H 6500 3450 50  0000 C CNN
+F 1 "10K" V 6600 3500 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 6530 3500 50  0001 C CNN
+F 3 "~" H 6600 3500 50  0001 C CNN
+F 4 "C25744" V 6600 3500 50  0001 C CNN "LCSC"
+	1    6600 3500
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:R R26
+U 1 1 60931C6F
+P 6150 3500
+F 0 "R26" H 6050 3450 50  0000 C CNN
+F 1 "10K" V 6150 3500 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 6080 3500 50  0001 C CNN
+F 3 "~" H 6150 3500 50  0001 C CNN
+F 4 "C25744" V 6150 3500 50  0001 C CNN "LCSC"
+	1    6150 3500
+	-1   0    0    1   
+$EndComp
+$Comp
+L Transistor_BJT:2N3055 Q4
+U 1 1 6091DDAA
+P 6350 3650
+F 0 "Q4" H 6200 3550 50  0000 L CNN
+F 1 "S8050" H 6200 3450 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 6550 3575 50  0001 L CIN
+F 3 "http://www.onsemi.com/pub_link/Collateral/2N3055-D.PDF" H 6350 3650 50  0001 L CNN
+F 4 "C2146" H 6350 3650 50  0001 C CNN "LCSC"
+	1    6350 3650
+	1    0    0    -1  
+$EndComp
+Text GLabel 6450 3450 1    50   Input ~ 0
+GPIO0
+Text GLabel 6900 3450 1    50   Input ~ 0
+EN
+Wire Wire Line
+	6100 3950 6100 3350
+Wire Wire Line
+	6100 3350 6150 3350
+Wire Wire Line
+	6100 3950 6900 3950
+Wire Wire Line
+	6600 3350 6550 3350
+Wire Wire Line
+	6550 3350 6550 3900
+Wire Wire Line
+	6550 3900 6450 3900
+Wire Wire Line
+	6900 3850 6900 3950
+Text Notes 6050 3100 0    50   ~ 0
+Auto Prog. Reset
+Wire Notes Line
+	4500 500  4500 1500
+Wire Notes Line
+	5250 500  5250 1050
+Wire Notes Line
+	5250 1050 5600 1050
+Wire Notes Line
+	5600 1050 5600 1500
+$Comp
+L Gut_Lib:ME6217C33P5G U3
+U 1 1 6099CA54
+P 1800 2200
+F 0 "U3" H 1800 2542 50  0000 C CNN
+F 1 "ME6217C33P5G" H 1800 2451 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-89-5" H 1800 2525 50  0001 C CIN
+F 3 "https://datasheet.lcsc.com/lcsc/1809050225_MICRONE-Nanjing-Micro-One-Elec-ME6217C33P5G_C81592.pdf" H 1800 2300 50  0001 C CNN
+F 4 "C81592" H 1800 2200 50  0001 C CNN "LCSC"
+	1    1800 2200
+	1    0    0    -1  
+$EndComp
+Connection ~ 1800 2500
+Wire Wire Line
+	1400 2200 1300 2200
+$Comp
+L Device:C C1
+U 1 1 609C63A7
+P 800 2250
+F 0 "C1" H 800 2350 50  0000 L CNN
+F 1 "0.1uF" H 800 2150 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 838 2100 50  0001 C CNN
+F 3 "~" H 800 2250 50  0001 C CNN
+F 4 "C1525" H 800 2250 50  0001 C CNN "LCSC"
+	1    800  2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	700  2100 800  2100
+Connection ~ 800  2100
+Wire Wire Line
+	800  2100 1400 2100
+$Comp
+L Device:C C5
+U 1 1 609C85EC
+P 2600 2250
+F 0 "C5" H 2600 2350 50  0000 L CNN
+F 1 "0.1uF" H 2600 2150 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 2638 2100 50  0001 C CNN
+F 3 "~" H 2600 2250 50  0001 C CNN
+F 4 "C1525" H 2600 2250 50  0001 C CNN "LCSC"
+	1    2600 2250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2200 2100 2600 2100
+Connection ~ 2600 2100
+Wire Wire Line
+	2600 2100 2700 2100
+Wire Wire Line
+	1300 2500 1800 2500
+Wire Wire Line
+	1800 2500 2600 2500
+Text GLabel 10550 4250 2    50   Input ~ 0
+SCL
+Text GLabel 10550 4150 2    50   Input ~ 0
+SDA
+Text GLabel 9700 2850 1    50   Input ~ 0
+3.3V
+Wire Wire Line
+	9550 2850 9650 2850
+Wire Wire Line
+	9750 2850 9850 2850
+Wire Wire Line
+	9750 2850 9650 2850
+Connection ~ 9750 2850
+Connection ~ 9650 2850
+Text GLabel 9750 6050 2    50   Input ~ 0
+GND
+$Comp
+L Device:C C10
+U 1 1 609DEF62
+P 9950 2600
+F 0 "C10" H 9950 2700 50  0000 L CNN
+F 1 "0.1uF" H 9950 2500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 9988 2450 50  0001 C CNN
+F 3 "~" H 9950 2600 50  0001 C CNN
+F 4 "C1525" H 9950 2600 50  0001 C CNN "LCSC"
+	1    9950 2600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C11
+U 1 1 609E0193
+P 10200 2600
+F 0 "C11" H 10200 2700 50  0000 L CNN
+F 1 "10uF" H 10200 2500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 10238 2450 50  0001 C CNN
+F 3 "~" H 10200 2600 50  0001 C CNN
+F 4 "C19702" H 10200 2600 50  0001 C CNN "LCSC"
+	1    10200 2600
+	1    0    0    -1  
+$EndComp
+Text GLabel 10100 2400 2    50   Input ~ 0
+3.3V
+Wire Wire Line
+	9950 2450 10100 2450
+Wire Wire Line
+	10200 2750 10100 2750
+Text GLabel 10100 2800 2    50   Input ~ 0
+GND
+Wire Wire Line
+	10100 2800 10100 2750
+Connection ~ 10100 2750
+Wire Wire Line
+	10100 2750 9950 2750
+Wire Wire Line
+	10100 2400 10100 2450
+Connection ~ 10100 2450
+Wire Wire Line
+	10100 2450 10200 2450
+$Comp
+L Device:D_Schottky D10
+U 1 1 609FC64C
+P 4800 1000
+F 0 "D10" V 4900 1000 50  0000 R CNN
+F 1 "B0520LW" H 4950 1100 50  0000 R CNN
+F 2 "Diode_SMD:D_SOD-123" H 4800 1000 50  0001 C CNN
+F 3 "~" H 4800 1000 50  0001 C CNN
+F 4 "C8570" V 4800 1000 50  0001 C CNN "LCSC"
+	1    4800 1000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:Antenna AE1
+U 1 1 609FE491
+P 10550 2550
+F 0 "AE1" H 10630 2539 50  0000 L CNN
+F 1 "Antenna" H 10550 2450 50  0000 L CNN
+F 2 "Librería_GutSigns:KH-3216-A35" H 10550 2550 50  0001 C CNN
+F 3 "~" H 10550 2550 50  0001 C CNN
+F 4 "C504002" H 10550 2550 50  0001 C CNN "LCSC"
+	1    10550 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C14
+U 1 1 60A02F0F
+P 10550 2900
+F 0 "C14" H 10550 3000 50  0000 L CNN
+F 1 "5.6pF" H 10650 2900 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 10588 2750 50  0001 C CNN
+F 3 "~" H 10550 2900 50  0001 C CNN
+F 4 "C1550" H 10550 2900 50  0001 C CNN "LCSC"
+	1    10550 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R28
+U 1 1 60A144A2
+P 8500 2900
+F 0 "R28" H 8350 2850 50  0000 C CNN
+F 1 "10K" V 8500 2900 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 8430 2900 50  0001 C CNN
+F 3 "~" H 8500 2900 50  0001 C CNN
+F 4 "C25744" V 8500 2900 50  0001 C CNN "LCSC"
+	1    8500 2900
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:C C9
+U 1 1 60A16600
+P 8500 3200
+F 0 "C9" H 8500 3300 50  0000 L CNN
+F 1 "10uF" H 8500 3100 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 8538 3050 50  0001 C CNN
+F 3 "~" H 8500 3200 50  0001 C CNN
+F 4 "C19702" H 8500 3200 50  0001 C CNN "LCSC"
+	1    8500 3200
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8950 3050 8500 3050
+Connection ~ 8500 3050
+Text GLabel 8500 2750 1    50   Input ~ 0
+3.3V
+Text GLabel 8500 3350 0    50   Input ~ 0
+GND
+Text GLabel 8950 3250 0    50   Input ~ 0
+B.ADC
+Text GLabel 2650 4750 2    50   Input ~ 0
+B.ADC
+Text GLabel 7250 2050 2    50   Input ~ 0
+B2
+Text GLabel 10550 4650 2    50   Input ~ 0
+B1
+Text GLabel 10550 4550 2    50   Input ~ 0
+B3
+Text GLabel 10550 5550 2    50   Input ~ 0
+B2
+Text GLabel 10550 5150 2    50   Input ~ 0
+B4
+Text GLabel 10550 4850 2    50   Input ~ 0
+Vib
+Text GLabel 1900 5500 0    50   Input ~ 0
+3.3V
+Text GLabel 1900 6500 0    50   Input ~ 0
+3.3V
+Text Notes 3750 1600 2    50   ~ 0
+Boot and shutdown
+Wire Notes Line
+	2950 1500 2950 3000
+Wire Notes Line
+	500  3950 3900 3950
+Wire Notes Line
+	3900 3000 3900 5300
+Wire Notes Line
+	4350 5300 4350 6650
+Wire Notes Line
+	2100 7700 500  7700
+Wire Notes Line
+	7150 3000 7150 4100
+Wire Notes Line
+	7150 4100 6000 4100
+Wire Notes Line
+	500  3000 7150 3000
+Wire Notes Line
+	1600 1600 500  1600
+Wire Notes Line
+	1600 1600 1600 500 
+$Comp
+L Device:C C18
+U 1 1 6087D25F
+P 7650 1050
+F 0 "C18" H 7750 1100 50  0000 L CNN
+F 1 "10nF" H 7750 1000 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 7688 900 50  0001 C CNN
+F 3 "~" H 7650 1050 50  0001 C CNN
+F 4 "C15195" H 7650 1050 50  0001 C CNN "LCSC"
+	1    7650 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C16
+U 1 1 6087EA32
+P 6850 1050
+F 0 "C16" H 6650 1050 50  0000 L CNN
+F 1 "100pF" H 6600 950 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 6888 900 50  0001 C CNN
+F 3 "~" H 6850 1050 50  0001 C CNN
+F 4 "C1546" H 6850 1050 50  0001 C CNN "LCSC"
+	1    6850 1050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6850 1300 6850 1200
+Wire Wire Line
+	6850 1300 7250 1300
+Text GLabel 7650 1200 2    50   Input ~ 0
+GND
+$Comp
+L Device:C C22
+U 1 1 60883D1F
+P 8950 1050
+F 0 "C22" H 9050 1100 50  0000 L CNN
+F 1 "10nF" H 9050 1000 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 8988 900 50  0001 C CNN
+F 3 "~" H 8950 1050 50  0001 C CNN
+F 4 "C15195" H 8950 1050 50  0001 C CNN "LCSC"
+	1    8950 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C20
+U 1 1 60884F4A
+P 8150 1050
+F 0 "C20" H 8250 1000 50  0000 L CNN
+F 1 "100pF" H 8250 1100 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 8188 900 50  0001 C CNN
+F 3 "~" H 8150 1050 50  0001 C CNN
+F 4 "C1546" H 8150 1050 50  0001 C CNN "LCSC"
+	1    8150 1050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8150 1300 8150 1200
+Wire Wire Line
+	8150 1300 8550 1300
+Text GLabel 8950 1200 2    50   Input ~ 0
+GND
+$Comp
+L Device:C C23
+U 1 1 6088BC11
+P 8950 1800
+F 0 "C23" H 9050 1850 50  0000 L CNN
+F 1 "10nF" H 9050 1750 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 8988 1650 50  0001 C CNN
+F 3 "~" H 8950 1800 50  0001 C CNN
+F 4 "C15195" H 8950 1800 50  0001 C CNN "LCSC"
+	1    8950 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C19
+U 1 1 6088C760
+P 7650 1800
+F 0 "C19" H 7750 1850 50  0000 L CNN
+F 1 "10nF" H 7750 1750 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 7688 1650 50  0001 C CNN
+F 3 "~" H 7650 1800 50  0001 C CNN
+F 4 "C15195" H 7650 1800 50  0001 C CNN "LCSC"
+	1    7650 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C17
+U 1 1 6088CD7F
+P 6850 1800
+F 0 "C17" H 6950 1750 50  0000 L CNN
+F 1 "100pF" H 6950 1850 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 6888 1650 50  0001 C CNN
+F 3 "~" H 6850 1800 50  0001 C CNN
+F 4 "C1546" H 6850 1800 50  0001 C CNN "LCSC"
+	1    6850 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C21
+U 1 1 6088D91A
+P 8150 1800
+F 0 "C21" H 8250 1750 50  0000 L CNN
+F 1 "100pF" H 8250 1850 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0402_1005Metric" H 8188 1650 50  0001 C CNN
+F 3 "~" H 8150 1800 50  0001 C CNN
+F 4 "C1546" H 8150 1800 50  0001 C CNN "LCSC"
+	1    8150 1800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6850 1950 6850 2050
+Wire Wire Line
+	6850 2050 7250 2050
+Text GLabel 7650 1950 2    50   Input ~ 0
+GND
+Wire Wire Line
+	8150 1950 8150 2050
+Wire Wire Line
+	8150 2050 8550 2050
+Text GLabel 8950 1950 2    50   Input ~ 0
+GND
+Text GLabel 8950 900  2    50   Input ~ 0
+5V
+$Comp
+L Device:R R8
+U 1 1 608FE7BD
+P 9000 1300
+F 0 "R8" V 8900 1250 50  0000 C CNN
+F 1 "100K" V 9000 1300 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 8930 1300 50  0001 C CNN
+F 3 "~" H 9000 1300 50  0001 C CNN
+F 4 "C25741" H 9000 1300 50  0001 C CNN "LCSC"
+	1    9000 1300
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R7
+U 1 1 608FF846
+P 8700 1300
+F 0 "R7" V 8600 1250 50  0000 C CNN
+F 1 "51K" V 8700 1300 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 8630 1300 50  0001 C CNN
+F 3 "~" H 8700 1300 50  0001 C CNN
+F 4 "C25794" H 8700 1300 50  0001 C CNN "LCSC"
+	1    8700 1300
+	0    -1   -1   0   
+$EndComp
+Text GLabel 8150 1300 0    50   Input ~ 0
+B3.5v
+Connection ~ 8550 1300
+Text GLabel 9150 1300 2    50   Input ~ 0
+GND
+Wire Notes Line
+	9400 2150 9400 500 
+Wire Notes Line
+	6550 2150 9400 2150
+Wire Notes Line
+	9400 1350 10700 1350
+Wire Notes Line
+	10700 1350 10700 500 
+Wire Notes Line
+	10700 500  500  500 
+Text GLabel 1200 800  2    50   Input ~ 0
+3.3V
+Text GLabel 3550 1300 0    50   Input ~ 0
+GND
+Text GLabel 3450 5550 2    50   Input ~ 0
+GND
+Text GLabel 10550 3050 2    50   Input ~ 0
+ANT
+Text GLabel 2650 900  2    50   Input ~ 0
+D+
+Text GLabel 2650 800  2    50   Input ~ 0
+D-
+Connection ~ 4950 2450
+Text GLabel 4950 2750 2    50   Input ~ 0
+GND
+$Comp
+L Device:R R23
+U 1 1 608CBA75
+P 4950 2600
+F 0 "R23" H 5100 2550 50  0000 C CNN
+F 1 "5.1K" V 4950 2600 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 4880 2600 50  0001 C CNN
+F 3 "~" H 4950 2600 50  0001 C CNN
+F 4 "C25905" V 4950 2600 50  0001 C CNN "LCSC"
+	1    4950 2600
+	1    0    0    -1  
+$EndComp
+Connection ~ 4200 2250
+Text GLabel 4200 2550 0    50   Input ~ 0
+GND
+$Comp
+L Device:R R22
+U 1 1 6093607B
+P 4200 2400
+F 0 "R22" H 4050 2400 50  0000 C CNN
+F 1 "5.1K" V 4200 2400 50  0000 C CNN
+F 2 "Resistor_SMD:R_0402_1005Metric" V 4130 2400 50  0001 C CNN
+F 3 "~" H 4200 2400 50  0001 C CNN
+F 4 "C25905" V 4200 2400 50  0001 C CNN "LCSC"
+	1    4200 2400
+	1    0    0    -1  
+$EndComp
+Text GLabel 3900 2250 0    50   Input ~ 0
+B3.5v
+$EndSCHEMATC

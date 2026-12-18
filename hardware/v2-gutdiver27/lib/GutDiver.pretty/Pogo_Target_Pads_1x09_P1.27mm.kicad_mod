@@ -1,0 +1,97 @@
+(footprint "Pogo_Target_Pads_1x09_P1.27mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "9 round test/pogo target pads, D0.9 mm, 1.27 mm pitch, for the service jig: GND, VBAT_SYS, 3V3, D+, D-, EN, BOOT, TX, RX.")
+  (tags "pogo test pads service")
+
+  (property "Reference" "REF**" (at 0 -1.27 0)
+    (layer "F.SilkS")
+    (uuid "9e76e815-39a3-42bb-972e-c6ec21f975ba")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Pogo_Target_Pads_1x09_P1.27mm" (at 0 1.27 0)
+    (layer "F.Fab")
+    (uuid "b82cca30-2957-4a1c-b8e2-22f5d648040b")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "7e7cc48f-d678-4b43-8960-26098c906a5a")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -5.8 -0.75)
+    (end 5.8 0.75)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "894f79f4-25b4-4af3-a217-4d280a28e18a")
+  )
+
+  (pad "1" smd circle
+    (at -5.08 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "967a4696-9e87-4b4d-a7a4-a2ea388ced14")
+  )
+
+  (pad "2" smd circle
+    (at -3.81 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "b7e71d21-1d4a-4d51-8f2e-3f71f2d6e9be")
+  )
+
+  (pad "3" smd circle
+    (at -2.54 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "44eff5d6-6fca-4119-a413-de9c8e71ea22")
+  )
+
+  (pad "4" smd circle
+    (at -1.27 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "e2cd2915-61d2-4be9-bcfc-6bdc9c12526a")
+  )
+
+  (pad "5" smd circle
+    (at 0 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "a02236bb-5ddc-4dda-8e48-056a05e3e1f5")
+  )
+
+  (pad "6" smd circle
+    (at 1.27 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "2b6f607d-9acb-4fbb-a6ee-5c92963b1270")
+  )
+
+  (pad "7" smd circle
+    (at 2.54 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "c3da1fab-2af7-4079-a685-9c8a902268da")
+  )
+
+  (pad "8" smd circle
+    (at 3.81 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "4529e17e-0d1a-4831-9a6d-94d1dd617ab7")
+  )
+
+  (pad "9" smd circle
+    (at 5.08 0)
+    (size 0.9 0.9)
+    (layers "F.Cu" "F.Mask")
+    (uuid "f750dfdc-236b-4327-b178-66d51acc318a")
+  )
+
+)

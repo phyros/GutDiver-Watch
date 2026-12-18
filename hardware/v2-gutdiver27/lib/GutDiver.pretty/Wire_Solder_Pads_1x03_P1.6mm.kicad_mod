@@ -1,0 +1,58 @@
+(footprint "Wire_Solder_Pads_1x03_P1.6mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Three SMD solder pads 1.0x1.4 mm, 1.6 mm pitch, for battery tabs/wires (+, -, NTC).")
+  (tags "solder pad battery tab")
+
+  (property "Reference" "REF**" (at 0 -1.27 0)
+    (layer "F.SilkS")
+    (uuid "bac3451a-95ca-4c74-b026-4df87c4b9798")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "Wire_Solder_Pads_1x03_P1.6mm" (at 0 1.27 0)
+    (layer "F.Fab")
+    (uuid "612f3107-e210-485d-9f6b-c15ad41fbc2e")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "94e269d9-cd5a-4889-af53-dd996eb84dfa")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -2.35 -0.95)
+    (end 2.35 0.95)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "74081e38-d3b3-4288-ad92-bc935d29632f")
+  )
+
+  (pad "1" smd roundrect
+    (at -1.6 0)
+    (size 1 1.4)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "cbe6c14b-ba54-4462-aea4-bd804271ada1")
+  )
+
+  (pad "2" smd roundrect
+    (at 0 0)
+    (size 1 1.4)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "d7fd6fd4-dd14-42da-a1c0-e1da70ca9bec")
+  )
+
+  (pad "3" smd roundrect
+    (at 1.6 0)
+    (size 1 1.4)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (roundrect_rratio 0.25)
+    (uuid "67ef0542-4eda-4a5a-96ec-c16c50309292")
+  )
+
+)
